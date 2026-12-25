@@ -1,0 +1,22 @@
+benchmark,channel,subset,diff_ZZ_minus_RBF,ci99_lo,ci99_hi,p
+neighbor-day,CH1,main,0.0028,-0.0148,0.02,0.623
+neighbor-day,CH2,main,-0.0203,-0.0418,0.002,0.022
+neighbor-day,CH3,main,-0.005,-0.0276,0.0129,0.504
+neighbor-day,ZCH1,main,0.045,-0.0173,0.1381,0.068
+neighbor-day,ZCH2,main,-0.067,-0.1349,-0.0172,0.0
+neighbor-day,ZCH3,main,0.0736,-0.0619,0.2344,0.158
+neighbor-day,ZCH4,main,0.0122,-0.0058,0.0407,0.098
+all devices running,CH1,one anomaly,-0.0705,-0.115,-0.0315,0.0
+all devices running,CH1,two anomalies,-0.0561,-0.0908,-0.0268,0.0
+all devices running,CH2,one anomaly,-0.0322,-0.093,0.034,0.235
+all devices running,CH2,two anomalies,-0.0141,-0.0826,0.0498,0.592
+all devices running,CH3,one anomaly,-0.0313,-0.0629,-0.0044,0.002
+all devices running,CH3,two anomalies,0.0098,-0.0171,0.0396,0.393
+all devices running,ZCH1,one anomaly,0.0147,-0.0618,0.0968,0.625
+all devices running,ZCH1,two anomalies,-0.0107,-0.0862,0.0647,0.707
+all devices running,ZCH2,one anomaly,-0.0019,-0.0118,0.0121,0.647
+all devices running,ZCH2,two anomalies,-0.0037,-0.0068,-0.0014,0.0
+all devices running,ZCH3,one anomaly,0.0058,-0.0345,0.0585,0.748
+all devices running,ZCH3,two anomalies,0.0256,-0.034,0.1108,0.435
+all devices running,ZCH4,one anomaly,-0.0095,-0.0352,0.0132,0.329
+all devices running,ZCH4,two anomalies,-0.0152,-0.0548,0.0178,0.27

@@ -1,0 +1,1079 @@
+benchmark,channel,method,role,label,mode,windows,detected
+neighbor-day,CH1,OC-SVM_RBF,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,CH1,OC-SVM_RBF,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,CH1,OC-SVM_RBF,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH1,OC-SVM_RBF,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH1,OC-SVM_RBF,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH1,OC-SVM_RBF,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH1,OC-SVM_RBF,test_drift,normal,ind,40,0.4
+neighbor-day,CH1,OC-SVM_RBF,test_normal,normal,cnt,96,0.0
+neighbor-day,CH1,OC-SVM_RBF,test_normal,normal,ind,40,0.05
+neighbor-day,CH1,OC-SVM_ZZ,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,CH1,OC-SVM_ZZ,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,CH1,OC-SVM_ZZ,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH1,OC-SVM_ZZ,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH1,OC-SVM_ZZ,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH1,OC-SVM_ZZ,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH1,OC-SVM_ZZ,test_drift,normal,ind,40,0.4
+neighbor-day,CH1,OC-SVM_ZZ,test_normal,normal,cnt,96,0.0
+neighbor-day,CH1,OC-SVM_ZZ,test_normal,normal,ind,40,0.05
+neighbor-day,CH1,Isolation_forest,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,CH1,Isolation_forest,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,CH1,Isolation_forest,test_anomaly,C1_2,cnt,40,0.35
+neighbor-day,CH1,Isolation_forest,test_anomaly,C1_2,ind,10,0.0
+neighbor-day,CH1,Isolation_forest,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH1,Isolation_forest,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH1,Isolation_forest,test_drift,normal,ind,40,0.0
+neighbor-day,CH1,Isolation_forest,test_normal,normal,cnt,96,0.0
+neighbor-day,CH1,Isolation_forest,test_normal,normal,ind,40,0.05
+neighbor-day,CH1,Autoencoder,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,CH1,Autoencoder,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,CH1,Autoencoder,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH1,Autoencoder,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH1,Autoencoder,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH1,Autoencoder,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH1,Autoencoder,test_drift,normal,ind,40,0.0
+neighbor-day,CH1,Autoencoder,test_normal,normal,cnt,96,0.0
+neighbor-day,CH1,Autoencoder,test_normal,normal,ind,40,0.05
+neighbor-day,CH1,Random_forest_(supervised),test_anomaly,C1_1,cnt,40,1.0
+neighbor-day,CH1,Random_forest_(supervised),test_anomaly,C1_1,ind,10,1.0
+neighbor-day,CH1,Random_forest_(supervised),test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH1,Random_forest_(supervised),test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH1,Random_forest_(supervised),test_anomaly,S1_1,ind,10,1.0
+neighbor-day,CH1,Random_forest_(supervised),test_anomaly,S2_1,ind,10,1.0
+neighbor-day,CH1,Random_forest_(supervised),test_normal,normal,cnt,96,0.01
+neighbor-day,CH1,Random_forest_(supervised),test_normal,normal,ind,40,0.0
+neighbor-day,CH2,OC-SVM_RBF,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,CH2,OC-SVM_RBF,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,CH2,OC-SVM_RBF,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH2,OC-SVM_RBF,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH2,OC-SVM_RBF,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH2,OC-SVM_RBF,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH2,OC-SVM_RBF,test_drift,normal,ind,40,0.475
+neighbor-day,CH2,OC-SVM_RBF,test_normal,normal,cnt,96,0.01
+neighbor-day,CH2,OC-SVM_RBF,test_normal,normal,ind,40,0.175
+neighbor-day,CH2,OC-SVM_ZZ,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,CH2,OC-SVM_ZZ,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,CH2,OC-SVM_ZZ,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH2,OC-SVM_ZZ,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH2,OC-SVM_ZZ,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH2,OC-SVM_ZZ,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH2,OC-SVM_ZZ,test_drift,normal,ind,40,0.0
+neighbor-day,CH2,OC-SVM_ZZ,test_normal,normal,cnt,96,0.021
+neighbor-day,CH2,OC-SVM_ZZ,test_normal,normal,ind,40,0.05
+neighbor-day,CH2,Isolation_forest,test_anomaly,C1_1,cnt,40,0.05
+neighbor-day,CH2,Isolation_forest,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,CH2,Isolation_forest,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH2,Isolation_forest,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH2,Isolation_forest,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH2,Isolation_forest,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH2,Isolation_forest,test_drift,normal,ind,40,0.0
+neighbor-day,CH2,Isolation_forest,test_normal,normal,cnt,96,0.01
+neighbor-day,CH2,Isolation_forest,test_normal,normal,ind,40,0.025
+neighbor-day,CH2,Autoencoder,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,CH2,Autoencoder,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,CH2,Autoencoder,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH2,Autoencoder,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH2,Autoencoder,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH2,Autoencoder,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH2,Autoencoder,test_drift,normal,ind,40,0.45
+neighbor-day,CH2,Autoencoder,test_normal,normal,cnt,96,0.0
+neighbor-day,CH2,Autoencoder,test_normal,normal,ind,40,0.025
+neighbor-day,CH2,Random_forest_(supervised),test_anomaly,C1_1,cnt,40,0.975
+neighbor-day,CH2,Random_forest_(supervised),test_anomaly,C1_1,ind,10,1.0
+neighbor-day,CH2,Random_forest_(supervised),test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH2,Random_forest_(supervised),test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH2,Random_forest_(supervised),test_anomaly,S1_1,ind,10,1.0
+neighbor-day,CH2,Random_forest_(supervised),test_anomaly,S2_1,ind,10,1.0
+neighbor-day,CH2,Random_forest_(supervised),test_normal,normal,cnt,96,0.0
+neighbor-day,CH2,Random_forest_(supervised),test_normal,normal,ind,40,0.0
+neighbor-day,CH3,OC-SVM_RBF,test_anomaly,C1_1,cnt,40,0.975
+neighbor-day,CH3,OC-SVM_RBF,test_anomaly,C1_1,ind,10,0.8
+neighbor-day,CH3,OC-SVM_RBF,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH3,OC-SVM_RBF,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH3,OC-SVM_RBF,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH3,OC-SVM_RBF,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH3,OC-SVM_RBF,test_drift,normal,ind,40,0.475
+neighbor-day,CH3,OC-SVM_RBF,test_normal,normal,cnt,96,0.0
+neighbor-day,CH3,OC-SVM_RBF,test_normal,normal,ind,40,0.05
+neighbor-day,CH3,OC-SVM_ZZ,test_anomaly,C1_1,cnt,40,1.0
+neighbor-day,CH3,OC-SVM_ZZ,test_anomaly,C1_1,ind,10,0.6
+neighbor-day,CH3,OC-SVM_ZZ,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH3,OC-SVM_ZZ,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH3,OC-SVM_ZZ,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH3,OC-SVM_ZZ,test_anomaly,S2_1,ind,10,0.1
+neighbor-day,CH3,OC-SVM_ZZ,test_drift,normal,ind,40,0.475
+neighbor-day,CH3,OC-SVM_ZZ,test_normal,normal,cnt,96,0.0
+neighbor-day,CH3,OC-SVM_ZZ,test_normal,normal,ind,40,0.075
+neighbor-day,CH3,Isolation_forest,test_anomaly,C1_1,cnt,40,0.25
+neighbor-day,CH3,Isolation_forest,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,CH3,Isolation_forest,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH3,Isolation_forest,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH3,Isolation_forest,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH3,Isolation_forest,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH3,Isolation_forest,test_drift,normal,ind,40,0.0
+neighbor-day,CH3,Isolation_forest,test_normal,normal,cnt,96,0.0
+neighbor-day,CH3,Isolation_forest,test_normal,normal,ind,40,0.075
+neighbor-day,CH3,Autoencoder,test_anomaly,C1_1,cnt,40,1.0
+neighbor-day,CH3,Autoencoder,test_anomaly,C1_1,ind,10,0.4
+neighbor-day,CH3,Autoencoder,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH3,Autoencoder,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH3,Autoencoder,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,CH3,Autoencoder,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,CH3,Autoencoder,test_drift,normal,ind,40,0.5
+neighbor-day,CH3,Autoencoder,test_normal,normal,cnt,96,0.01
+neighbor-day,CH3,Autoencoder,test_normal,normal,ind,40,0.125
+neighbor-day,CH3,Random_forest_(supervised),test_anomaly,C1_1,cnt,40,1.0
+neighbor-day,CH3,Random_forest_(supervised),test_anomaly,C1_1,ind,10,1.0
+neighbor-day,CH3,Random_forest_(supervised),test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,CH3,Random_forest_(supervised),test_anomaly,C1_2,ind,10,1.0
+neighbor-day,CH3,Random_forest_(supervised),test_anomaly,S1_1,ind,10,1.0
+neighbor-day,CH3,Random_forest_(supervised),test_anomaly,S2_1,ind,10,1.0
+neighbor-day,CH3,Random_forest_(supervised),test_normal,normal,cnt,96,0.062
+neighbor-day,CH3,Random_forest_(supervised),test_normal,normal,ind,40,0.0
+neighbor-day,ZCH1,OC-SVM_RBF,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH1,OC-SVM_RBF,test_anomaly,C1_1,ind,10,0.6
+neighbor-day,ZCH1,OC-SVM_RBF,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH1,OC-SVM_RBF,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH1,OC-SVM_RBF,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH1,OC-SVM_RBF,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH1,OC-SVM_RBF,test_drift,normal,ind,40,0.0
+neighbor-day,ZCH1,OC-SVM_RBF,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH1,OC-SVM_RBF,test_normal,normal,ind,40,0.025
+neighbor-day,ZCH1,OC-SVM_ZZ,test_anomaly,C1_1,cnt,40,0.975
+neighbor-day,ZCH1,OC-SVM_ZZ,test_anomaly,C1_1,ind,10,0.6
+neighbor-day,ZCH1,OC-SVM_ZZ,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH1,OC-SVM_ZZ,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH1,OC-SVM_ZZ,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH1,OC-SVM_ZZ,test_anomaly,S2_1,ind,10,1.0
+neighbor-day,ZCH1,OC-SVM_ZZ,test_drift,normal,ind,40,0.025
+neighbor-day,ZCH1,OC-SVM_ZZ,test_normal,normal,cnt,96,0.031
+neighbor-day,ZCH1,OC-SVM_ZZ,test_normal,normal,ind,40,0.0
+neighbor-day,ZCH1,Isolation_forest,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH1,Isolation_forest,test_anomaly,C1_1,ind,10,0.9
+neighbor-day,ZCH1,Isolation_forest,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH1,Isolation_forest,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH1,Isolation_forest,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH1,Isolation_forest,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH1,Isolation_forest,test_drift,normal,ind,40,0.025
+neighbor-day,ZCH1,Isolation_forest,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH1,Isolation_forest,test_normal,normal,ind,40,0.0
+neighbor-day,ZCH1,Autoencoder,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH1,Autoencoder,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH1,Autoencoder,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH1,Autoencoder,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH1,Autoencoder,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH1,Autoencoder,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH1,Autoencoder,test_drift,normal,ind,40,0.0
+neighbor-day,ZCH1,Autoencoder,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH1,Autoencoder,test_normal,normal,ind,40,0.0
+neighbor-day,ZCH1,Random_forest_(supervised),test_anomaly,C1_1,cnt,40,1.0
+neighbor-day,ZCH1,Random_forest_(supervised),test_anomaly,C1_1,ind,10,1.0
+neighbor-day,ZCH1,Random_forest_(supervised),test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH1,Random_forest_(supervised),test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH1,Random_forest_(supervised),test_anomaly,S1_1,ind,10,1.0
+neighbor-day,ZCH1,Random_forest_(supervised),test_anomaly,S2_1,ind,10,1.0
+neighbor-day,ZCH1,Random_forest_(supervised),test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH1,Random_forest_(supervised),test_normal,normal,ind,40,0.0
+neighbor-day,ZCH2,OC-SVM_RBF,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH2,OC-SVM_RBF,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH2,OC-SVM_RBF,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH2,OC-SVM_RBF,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH2,OC-SVM_RBF,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH2,OC-SVM_RBF,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH2,OC-SVM_RBF,test_drift,normal,ind,40,0.025
+neighbor-day,ZCH2,OC-SVM_RBF,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH2,OC-SVM_RBF,test_normal,normal,ind,40,0.1
+neighbor-day,ZCH2,OC-SVM_ZZ,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH2,OC-SVM_ZZ,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH2,OC-SVM_ZZ,test_anomaly,C1_2,cnt,40,0.225
+neighbor-day,ZCH2,OC-SVM_ZZ,test_anomaly,C1_2,ind,10,0.9
+neighbor-day,ZCH2,OC-SVM_ZZ,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH2,OC-SVM_ZZ,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH2,OC-SVM_ZZ,test_drift,normal,ind,40,0.0
+neighbor-day,ZCH2,OC-SVM_ZZ,test_normal,normal,cnt,96,0.062
+neighbor-day,ZCH2,OC-SVM_ZZ,test_normal,normal,ind,40,0.15
+neighbor-day,ZCH2,Isolation_forest,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH2,Isolation_forest,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH2,Isolation_forest,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH2,Isolation_forest,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH2,Isolation_forest,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH2,Isolation_forest,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH2,Isolation_forest,test_drift,normal,ind,40,0.0
+neighbor-day,ZCH2,Isolation_forest,test_normal,normal,cnt,96,0.01
+neighbor-day,ZCH2,Isolation_forest,test_normal,normal,ind,40,0.0
+neighbor-day,ZCH2,Autoencoder,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH2,Autoencoder,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH2,Autoencoder,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH2,Autoencoder,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH2,Autoencoder,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH2,Autoencoder,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH2,Autoencoder,test_drift,normal,ind,40,0.325
+neighbor-day,ZCH2,Autoencoder,test_normal,normal,cnt,96,0.01
+neighbor-day,ZCH2,Autoencoder,test_normal,normal,ind,40,0.025
+neighbor-day,ZCH2,Random_forest_(supervised),test_anomaly,C1_1,cnt,40,0.925
+neighbor-day,ZCH2,Random_forest_(supervised),test_anomaly,C1_1,ind,10,1.0
+neighbor-day,ZCH2,Random_forest_(supervised),test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH2,Random_forest_(supervised),test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH2,Random_forest_(supervised),test_anomaly,S1_1,ind,10,0.9
+neighbor-day,ZCH2,Random_forest_(supervised),test_anomaly,S2_1,ind,10,1.0
+neighbor-day,ZCH2,Random_forest_(supervised),test_normal,normal,cnt,96,0.021
+neighbor-day,ZCH2,Random_forest_(supervised),test_normal,normal,ind,40,0.0
+neighbor-day,ZCH3,OC-SVM_RBF,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH3,OC-SVM_RBF,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH3,OC-SVM_RBF,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH3,OC-SVM_RBF,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH3,OC-SVM_RBF,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH3,OC-SVM_RBF,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH3,OC-SVM_RBF,test_drift,normal,ind,40,0.0
+neighbor-day,ZCH3,OC-SVM_RBF,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH3,OC-SVM_RBF,test_normal,normal,ind,40,0.05
+neighbor-day,ZCH3,OC-SVM_ZZ,test_anomaly,C1_1,cnt,40,0.325
+neighbor-day,ZCH3,OC-SVM_ZZ,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH3,OC-SVM_ZZ,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH3,OC-SVM_ZZ,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH3,OC-SVM_ZZ,test_anomaly,S1_1,ind,10,0.9
+neighbor-day,ZCH3,OC-SVM_ZZ,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH3,OC-SVM_ZZ,test_drift,normal,ind,40,0.0
+neighbor-day,ZCH3,OC-SVM_ZZ,test_normal,normal,cnt,96,0.021
+neighbor-day,ZCH3,OC-SVM_ZZ,test_normal,normal,ind,40,0.0
+neighbor-day,ZCH3,Isolation_forest,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH3,Isolation_forest,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH3,Isolation_forest,test_anomaly,C1_2,cnt,40,0.4
+neighbor-day,ZCH3,Isolation_forest,test_anomaly,C1_2,ind,10,0.3
+neighbor-day,ZCH3,Isolation_forest,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH3,Isolation_forest,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH3,Isolation_forest,test_drift,normal,ind,40,0.0
+neighbor-day,ZCH3,Isolation_forest,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH3,Isolation_forest,test_normal,normal,ind,40,0.05
+neighbor-day,ZCH3,Autoencoder,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH3,Autoencoder,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH3,Autoencoder,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH3,Autoencoder,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH3,Autoencoder,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH3,Autoencoder,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH3,Autoencoder,test_drift,normal,ind,40,0.275
+neighbor-day,ZCH3,Autoencoder,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH3,Autoencoder,test_normal,normal,ind,40,0.05
+neighbor-day,ZCH3,Random_forest_(supervised),test_anomaly,C1_1,cnt,40,0.825
+neighbor-day,ZCH3,Random_forest_(supervised),test_anomaly,C1_1,ind,10,1.0
+neighbor-day,ZCH3,Random_forest_(supervised),test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH3,Random_forest_(supervised),test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH3,Random_forest_(supervised),test_anomaly,S1_1,ind,10,1.0
+neighbor-day,ZCH3,Random_forest_(supervised),test_anomaly,S2_1,ind,10,1.0
+neighbor-day,ZCH3,Random_forest_(supervised),test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH3,Random_forest_(supervised),test_normal,normal,ind,40,0.075
+neighbor-day,ZCH4,OC-SVM_RBF,test_anomaly,C1_1,cnt,40,0.5
+neighbor-day,ZCH4,OC-SVM_RBF,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH4,OC-SVM_RBF,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH4,OC-SVM_RBF,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH4,OC-SVM_RBF,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH4,OC-SVM_RBF,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH4,OC-SVM_RBF,test_drift,normal,ind,40,0.3
+neighbor-day,ZCH4,OC-SVM_RBF,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH4,OC-SVM_RBF,test_normal,normal,ind,40,0.025
+neighbor-day,ZCH4,OC-SVM_ZZ,test_anomaly,C1_1,cnt,40,0.55
+neighbor-day,ZCH4,OC-SVM_ZZ,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH4,OC-SVM_ZZ,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH4,OC-SVM_ZZ,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH4,OC-SVM_ZZ,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH4,OC-SVM_ZZ,test_anomaly,S2_1,ind,10,0.3
+neighbor-day,ZCH4,OC-SVM_ZZ,test_drift,normal,ind,40,0.275
+neighbor-day,ZCH4,OC-SVM_ZZ,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH4,OC-SVM_ZZ,test_normal,normal,ind,40,0.025
+neighbor-day,ZCH4,Isolation_forest,test_anomaly,C1_1,cnt,40,0.0
+neighbor-day,ZCH4,Isolation_forest,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH4,Isolation_forest,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH4,Isolation_forest,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH4,Isolation_forest,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH4,Isolation_forest,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH4,Isolation_forest,test_drift,normal,ind,40,0.0
+neighbor-day,ZCH4,Isolation_forest,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH4,Isolation_forest,test_normal,normal,ind,40,0.0
+neighbor-day,ZCH4,Autoencoder,test_anomaly,C1_1,cnt,40,0.075
+neighbor-day,ZCH4,Autoencoder,test_anomaly,C1_1,ind,10,0.0
+neighbor-day,ZCH4,Autoencoder,test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH4,Autoencoder,test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH4,Autoencoder,test_anomaly,S1_1,ind,10,0.0
+neighbor-day,ZCH4,Autoencoder,test_anomaly,S2_1,ind,10,0.0
+neighbor-day,ZCH4,Autoencoder,test_drift,normal,ind,40,0.0
+neighbor-day,ZCH4,Autoencoder,test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH4,Autoencoder,test_normal,normal,ind,40,0.0
+neighbor-day,ZCH4,Random_forest_(supervised),test_anomaly,C1_1,cnt,40,1.0
+neighbor-day,ZCH4,Random_forest_(supervised),test_anomaly,C1_1,ind,10,1.0
+neighbor-day,ZCH4,Random_forest_(supervised),test_anomaly,C1_2,cnt,40,1.0
+neighbor-day,ZCH4,Random_forest_(supervised),test_anomaly,C1_2,ind,10,1.0
+neighbor-day,ZCH4,Random_forest_(supervised),test_anomaly,S1_1,ind,10,1.0
+neighbor-day,ZCH4,Random_forest_(supervised),test_anomaly,S2_1,ind,10,1.0
+neighbor-day,ZCH4,Random_forest_(supervised),test_normal,normal,cnt,96,0.0
+neighbor-day,ZCH4,Random_forest_(supervised),test_normal,normal,ind,40,0.0
+all devices running,CH1,RBF,test_anomaly1,C1_1,cnt,40,0.4
+all devices running,CH1,RBF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH1,RBF,test_anomaly1,P1_1,cnt,40,0.575
+all devices running,CH1,RBF,test_anomaly1,P1_2,cnt,40,0.925
+all devices running,CH1,RBF,test_anomaly1,S1_1,cnt,40,0.75
+all devices running,CH1,RBF,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,CH1,RBF,test_anomaly1,S2_1,cnt,40,0.65
+all devices running,CH1,RBF,test_anomaly1,S2_2,cnt,40,0.95
+all devices running,CH1,RBF,test_anomaly2,P1_1+C1_1,cnt,40,0.625
+all devices running,CH1,RBF,test_anomaly2,S1_1+C1_1,cnt,40,0.975
+all devices running,CH1,RBF,test_anomaly2,S1_1+P1_1,cnt,40,0.825
+all devices running,CH1,RBF,test_anomaly2,S1_1+S2_1,cnt,40,0.825
+all devices running,CH1,RBF,test_anomaly2,S1_1+S2_2,cnt,40,0.625
+all devices running,CH1,RBF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH1,RBF,test_anomaly2,S1_2+P1_2,cnt,40,0.725
+all devices running,CH1,RBF,test_anomaly2,S1_2+S2_1,cnt,40,0.925
+all devices running,CH1,RBF,test_anomaly2,S1_2+S2_2,cnt,40,0.9
+all devices running,CH1,RBF,test_anomaly2,S2_1+C1_1,cnt,40,0.95
+all devices running,CH1,RBF,test_anomaly2,S2_1+P1_1,cnt,40,0.45
+all devices running,CH1,RBF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH1,RBF,test_anomaly2,S2_2+P1_2,cnt,40,0.875
+all devices running,CH1,RBF,test_normal,normal,cnt,24,0.083
+all devices running,CH1,ZZ,test_anomaly1,C1_1,cnt,40,0.05
+all devices running,CH1,ZZ,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH1,ZZ,test_anomaly1,P1_1,cnt,40,0.55
+all devices running,CH1,ZZ,test_anomaly1,P1_2,cnt,40,0.775
+all devices running,CH1,ZZ,test_anomaly1,S1_1,cnt,40,0.675
+all devices running,CH1,ZZ,test_anomaly1,S1_2,cnt,40,0.5
+all devices running,CH1,ZZ,test_anomaly1,S2_1,cnt,40,0.5
+all devices running,CH1,ZZ,test_anomaly1,S2_2,cnt,40,0.925
+all devices running,CH1,ZZ,test_anomaly2,P1_1+C1_1,cnt,40,0.425
+all devices running,CH1,ZZ,test_anomaly2,S1_1+C1_1,cnt,40,0.9
+all devices running,CH1,ZZ,test_anomaly2,S1_1+P1_1,cnt,40,0.35
+all devices running,CH1,ZZ,test_anomaly2,S1_1+S2_1,cnt,40,0.9
+all devices running,CH1,ZZ,test_anomaly2,S1_1+S2_2,cnt,40,0.425
+all devices running,CH1,ZZ,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH1,ZZ,test_anomaly2,S1_2+P1_2,cnt,40,0.5
+all devices running,CH1,ZZ,test_anomaly2,S1_2+S2_1,cnt,40,0.625
+all devices running,CH1,ZZ,test_anomaly2,S1_2+S2_2,cnt,40,0.725
+all devices running,CH1,ZZ,test_anomaly2,S2_1+C1_1,cnt,40,0.775
+all devices running,CH1,ZZ,test_anomaly2,S2_1+P1_1,cnt,40,0.125
+all devices running,CH1,ZZ,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH1,ZZ,test_anomaly2,S2_2+P1_2,cnt,40,0.725
+all devices running,CH1,ZZ,test_normal,normal,cnt,24,0.083
+all devices running,CH1,IF,test_anomaly1,C1_1,cnt,40,0.025
+all devices running,CH1,IF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH1,IF,test_anomaly1,P1_1,cnt,40,0.4
+all devices running,CH1,IF,test_anomaly1,P1_2,cnt,40,0.85
+all devices running,CH1,IF,test_anomaly1,S1_1,cnt,40,0.5
+all devices running,CH1,IF,test_anomaly1,S1_2,cnt,40,0.5
+all devices running,CH1,IF,test_anomaly1,S2_1,cnt,40,0.45
+all devices running,CH1,IF,test_anomaly1,S2_2,cnt,40,0.975
+all devices running,CH1,IF,test_anomaly2,P1_1+C1_1,cnt,40,0.2
+all devices running,CH1,IF,test_anomaly2,S1_1+C1_1,cnt,40,0.725
+all devices running,CH1,IF,test_anomaly2,S1_1+P1_1,cnt,40,0.325
+all devices running,CH1,IF,test_anomaly2,S1_1+S2_1,cnt,40,0.875
+all devices running,CH1,IF,test_anomaly2,S1_1+S2_2,cnt,40,0.225
+all devices running,CH1,IF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH1,IF,test_anomaly2,S1_2+P1_2,cnt,40,0.15
+all devices running,CH1,IF,test_anomaly2,S1_2+S2_1,cnt,40,0.675
+all devices running,CH1,IF,test_anomaly2,S1_2+S2_2,cnt,40,0.6
+all devices running,CH1,IF,test_anomaly2,S2_1+C1_1,cnt,40,0.575
+all devices running,CH1,IF,test_anomaly2,S2_1+P1_1,cnt,40,0.05
+all devices running,CH1,IF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH1,IF,test_anomaly2,S2_2+P1_2,cnt,40,0.675
+all devices running,CH1,IF,test_normal,normal,cnt,24,0.083
+all devices running,CH1,AE,test_anomaly1,C1_1,cnt,40,0.0
+all devices running,CH1,AE,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH1,AE,test_anomaly1,P1_1,cnt,40,0.275
+all devices running,CH1,AE,test_anomaly1,P1_2,cnt,40,0.45
+all devices running,CH1,AE,test_anomaly1,S1_1,cnt,40,0.35
+all devices running,CH1,AE,test_anomaly1,S1_2,cnt,40,0.325
+all devices running,CH1,AE,test_anomaly1,S2_1,cnt,40,0.4
+all devices running,CH1,AE,test_anomaly1,S2_2,cnt,40,0.45
+all devices running,CH1,AE,test_anomaly2,P1_1+C1_1,cnt,40,0.2
+all devices running,CH1,AE,test_anomaly2,S1_1+C1_1,cnt,40,0.475
+all devices running,CH1,AE,test_anomaly2,S1_1+P1_1,cnt,40,0.15
+all devices running,CH1,AE,test_anomaly2,S1_1+S2_1,cnt,40,0.775
+all devices running,CH1,AE,test_anomaly2,S1_1+S2_2,cnt,40,0.175
+all devices running,CH1,AE,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH1,AE,test_anomaly2,S1_2+P1_2,cnt,40,0.05
+all devices running,CH1,AE,test_anomaly2,S1_2+S2_1,cnt,40,0.475
+all devices running,CH1,AE,test_anomaly2,S1_2+S2_2,cnt,40,0.65
+all devices running,CH1,AE,test_anomaly2,S2_1+C1_1,cnt,40,0.4
+all devices running,CH1,AE,test_anomaly2,S2_1+P1_1,cnt,40,0.0
+all devices running,CH1,AE,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH1,AE,test_anomaly2,S2_2+P1_2,cnt,40,0.45
+all devices running,CH1,AE,test_normal,normal,cnt,24,0.0
+all devices running,CH1,RF,test_anomaly1,C1_1,cnt,40,0.325
+all devices running,CH1,RF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH1,RF,test_anomaly1,P1_1,cnt,40,0.375
+all devices running,CH1,RF,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,CH1,RF,test_anomaly1,S1_1,cnt,40,0.325
+all devices running,CH1,RF,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,CH1,RF,test_anomaly1,S2_1,cnt,40,0.375
+all devices running,CH1,RF,test_anomaly1,S2_2,cnt,40,0.85
+all devices running,CH1,RF,test_anomaly2,P1_1+C1_1,cnt,40,0.625
+all devices running,CH1,RF,test_anomaly2,S1_1+C1_1,cnt,40,0.975
+all devices running,CH1,RF,test_anomaly2,S1_1+P1_1,cnt,40,0.525
+all devices running,CH1,RF,test_anomaly2,S1_1+S2_1,cnt,40,0.725
+all devices running,CH1,RF,test_anomaly2,S1_1+S2_2,cnt,40,0.575
+all devices running,CH1,RF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH1,RF,test_anomaly2,S1_2+P1_2,cnt,40,0.45
+all devices running,CH1,RF,test_anomaly2,S1_2+S2_1,cnt,40,0.975
+all devices running,CH1,RF,test_anomaly2,S1_2+S2_2,cnt,40,0.7
+all devices running,CH1,RF,test_anomaly2,S2_1+C1_1,cnt,40,0.925
+all devices running,CH1,RF,test_anomaly2,S2_1+P1_1,cnt,40,0.3
+all devices running,CH1,RF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH1,RF,test_anomaly2,S2_2+P1_2,cnt,40,0.975
+all devices running,CH1,RF,test_normal,normal,cnt,24,0.042
+all devices running,CH2,RBF,test_anomaly1,C1_1,cnt,40,0.65
+all devices running,CH2,RBF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH2,RBF,test_anomaly1,P1_1,cnt,40,0.0
+all devices running,CH2,RBF,test_anomaly1,P1_2,cnt,40,0.4
+all devices running,CH2,RBF,test_anomaly1,S1_1,cnt,40,0.025
+all devices running,CH2,RBF,test_anomaly1,S1_2,cnt,40,0.075
+all devices running,CH2,RBF,test_anomaly1,S2_1,cnt,40,0.7
+all devices running,CH2,RBF,test_anomaly1,S2_2,cnt,40,0.3
+all devices running,CH2,RBF,test_anomaly2,P1_1+C1_1,cnt,40,0.05
+all devices running,CH2,RBF,test_anomaly2,S1_1+C1_1,cnt,40,0.575
+all devices running,CH2,RBF,test_anomaly2,S1_1+P1_1,cnt,40,0.8
+all devices running,CH2,RBF,test_anomaly2,S1_1+S2_1,cnt,40,0.8
+all devices running,CH2,RBF,test_anomaly2,S1_1+S2_2,cnt,40,0.0
+all devices running,CH2,RBF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH2,RBF,test_anomaly2,S1_2+P1_2,cnt,40,0.225
+all devices running,CH2,RBF,test_anomaly2,S1_2+S2_1,cnt,40,0.0
+all devices running,CH2,RBF,test_anomaly2,S1_2+S2_2,cnt,40,0.075
+all devices running,CH2,RBF,test_anomaly2,S2_1+C1_1,cnt,40,0.025
+all devices running,CH2,RBF,test_anomaly2,S2_1+P1_1,cnt,40,0.0
+all devices running,CH2,RBF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH2,RBF,test_anomaly2,S2_2+P1_2,cnt,40,0.275
+all devices running,CH2,RBF,test_normal,normal,cnt,24,0.125
+all devices running,CH2,ZZ,test_anomaly1,C1_1,cnt,40,0.075
+all devices running,CH2,ZZ,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH2,ZZ,test_anomaly1,P1_1,cnt,40,0.0
+all devices running,CH2,ZZ,test_anomaly1,P1_2,cnt,40,0.6
+all devices running,CH2,ZZ,test_anomaly1,S1_1,cnt,40,0.05
+all devices running,CH2,ZZ,test_anomaly1,S1_2,cnt,40,0.175
+all devices running,CH2,ZZ,test_anomaly1,S2_1,cnt,40,0.575
+all devices running,CH2,ZZ,test_anomaly1,S2_2,cnt,40,0.225
+all devices running,CH2,ZZ,test_anomaly2,P1_1+C1_1,cnt,40,0.0
+all devices running,CH2,ZZ,test_anomaly2,S1_1+C1_1,cnt,40,0.5
+all devices running,CH2,ZZ,test_anomaly2,S1_1+P1_1,cnt,40,0.25
+all devices running,CH2,ZZ,test_anomaly2,S1_1+S2_1,cnt,40,0.65
+all devices running,CH2,ZZ,test_anomaly2,S1_1+S2_2,cnt,40,0.125
+all devices running,CH2,ZZ,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH2,ZZ,test_anomaly2,S1_2+P1_2,cnt,40,0.375
+all devices running,CH2,ZZ,test_anomaly2,S1_2+S2_1,cnt,40,0.225
+all devices running,CH2,ZZ,test_anomaly2,S1_2+S2_2,cnt,40,0.325
+all devices running,CH2,ZZ,test_anomaly2,S2_1+C1_1,cnt,40,0.0
+all devices running,CH2,ZZ,test_anomaly2,S2_1+P1_1,cnt,40,0.1
+all devices running,CH2,ZZ,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH2,ZZ,test_anomaly2,S2_2+P1_2,cnt,40,0.175
+all devices running,CH2,ZZ,test_normal,normal,cnt,24,0.125
+all devices running,CH2,IF,test_anomaly1,C1_1,cnt,40,0.025
+all devices running,CH2,IF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH2,IF,test_anomaly1,P1_1,cnt,40,0.0
+all devices running,CH2,IF,test_anomaly1,P1_2,cnt,40,0.475
+all devices running,CH2,IF,test_anomaly1,S1_1,cnt,40,0.0
+all devices running,CH2,IF,test_anomaly1,S1_2,cnt,40,0.025
+all devices running,CH2,IF,test_anomaly1,S2_1,cnt,40,0.55
+all devices running,CH2,IF,test_anomaly1,S2_2,cnt,40,0.275
+all devices running,CH2,IF,test_anomaly2,P1_1+C1_1,cnt,40,0.0
+all devices running,CH2,IF,test_anomaly2,S1_1+C1_1,cnt,40,0.275
+all devices running,CH2,IF,test_anomaly2,S1_1+P1_1,cnt,40,0.3
+all devices running,CH2,IF,test_anomaly2,S1_1+S2_1,cnt,40,0.55
+all devices running,CH2,IF,test_anomaly2,S1_1+S2_2,cnt,40,0.125
+all devices running,CH2,IF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH2,IF,test_anomaly2,S1_2+P1_2,cnt,40,0.425
+all devices running,CH2,IF,test_anomaly2,S1_2+S2_1,cnt,40,0.3
+all devices running,CH2,IF,test_anomaly2,S1_2+S2_2,cnt,40,0.25
+all devices running,CH2,IF,test_anomaly2,S2_1+C1_1,cnt,40,0.0
+all devices running,CH2,IF,test_anomaly2,S2_1+P1_1,cnt,40,0.0
+all devices running,CH2,IF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH2,IF,test_anomaly2,S2_2+P1_2,cnt,40,0.25
+all devices running,CH2,IF,test_normal,normal,cnt,24,0.042
+all devices running,CH2,AE,test_anomaly1,C1_1,cnt,40,0.975
+all devices running,CH2,AE,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH2,AE,test_anomaly1,P1_1,cnt,40,0.0
+all devices running,CH2,AE,test_anomaly1,P1_2,cnt,40,0.55
+all devices running,CH2,AE,test_anomaly1,S1_1,cnt,40,0.05
+all devices running,CH2,AE,test_anomaly1,S1_2,cnt,40,0.275
+all devices running,CH2,AE,test_anomaly1,S2_1,cnt,40,0.625
+all devices running,CH2,AE,test_anomaly1,S2_2,cnt,40,0.55
+all devices running,CH2,AE,test_anomaly2,P1_1+C1_1,cnt,40,0.05
+all devices running,CH2,AE,test_anomaly2,S1_1+C1_1,cnt,40,0.7
+all devices running,CH2,AE,test_anomaly2,S1_1+P1_1,cnt,40,0.85
+all devices running,CH2,AE,test_anomaly2,S1_1+S2_1,cnt,40,0.875
+all devices running,CH2,AE,test_anomaly2,S1_1+S2_2,cnt,40,0.1
+all devices running,CH2,AE,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH2,AE,test_anomaly2,S1_2+P1_2,cnt,40,0.425
+all devices running,CH2,AE,test_anomaly2,S1_2+S2_1,cnt,40,0.275
+all devices running,CH2,AE,test_anomaly2,S1_2+S2_2,cnt,40,0.375
+all devices running,CH2,AE,test_anomaly2,S2_1+C1_1,cnt,40,0.375
+all devices running,CH2,AE,test_anomaly2,S2_1+P1_1,cnt,40,0.05
+all devices running,CH2,AE,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH2,AE,test_anomaly2,S2_2+P1_2,cnt,40,0.6
+all devices running,CH2,AE,test_normal,normal,cnt,24,0.0
+all devices running,CH2,RF,test_anomaly1,C1_1,cnt,40,1.0
+all devices running,CH2,RF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH2,RF,test_anomaly1,P1_1,cnt,40,0.15
+all devices running,CH2,RF,test_anomaly1,P1_2,cnt,40,0.95
+all devices running,CH2,RF,test_anomaly1,S1_1,cnt,40,0.45
+all devices running,CH2,RF,test_anomaly1,S1_2,cnt,40,0.8
+all devices running,CH2,RF,test_anomaly1,S2_1,cnt,40,0.7
+all devices running,CH2,RF,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,CH2,RF,test_anomaly2,P1_1+C1_1,cnt,40,0.425
+all devices running,CH2,RF,test_anomaly2,S1_1+C1_1,cnt,40,0.975
+all devices running,CH2,RF,test_anomaly2,S1_1+P1_1,cnt,40,1.0
+all devices running,CH2,RF,test_anomaly2,S1_1+S2_1,cnt,40,0.975
+all devices running,CH2,RF,test_anomaly2,S1_1+S2_2,cnt,40,0.775
+all devices running,CH2,RF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH2,RF,test_anomaly2,S1_2+P1_2,cnt,40,0.925
+all devices running,CH2,RF,test_anomaly2,S1_2+S2_1,cnt,40,0.6
+all devices running,CH2,RF,test_anomaly2,S1_2+S2_2,cnt,40,0.85
+all devices running,CH2,RF,test_anomaly2,S2_1+C1_1,cnt,40,0.475
+all devices running,CH2,RF,test_anomaly2,S2_1+P1_1,cnt,40,0.85
+all devices running,CH2,RF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH2,RF,test_anomaly2,S2_2+P1_2,cnt,40,0.925
+all devices running,CH2,RF,test_normal,normal,cnt,24,0.208
+all devices running,CH3,RBF,test_anomaly1,C1_1,cnt,40,0.0
+all devices running,CH3,RBF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH3,RBF,test_anomaly1,P1_1,cnt,40,0.0
+all devices running,CH3,RBF,test_anomaly1,P1_2,cnt,40,0.9
+all devices running,CH3,RBF,test_anomaly1,S1_1,cnt,40,0.775
+all devices running,CH3,RBF,test_anomaly1,S1_2,cnt,40,0.5
+all devices running,CH3,RBF,test_anomaly1,S2_1,cnt,40,1.0
+all devices running,CH3,RBF,test_anomaly1,S2_2,cnt,40,0.55
+all devices running,CH3,RBF,test_anomaly2,P1_1+C1_1,cnt,40,0.425
+all devices running,CH3,RBF,test_anomaly2,S1_1+C1_1,cnt,40,0.0
+all devices running,CH3,RBF,test_anomaly2,S1_1+P1_1,cnt,40,0.075
+all devices running,CH3,RBF,test_anomaly2,S1_1+S2_1,cnt,40,0.05
+all devices running,CH3,RBF,test_anomaly2,S1_1+S2_2,cnt,40,0.8
+all devices running,CH3,RBF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH3,RBF,test_anomaly2,S1_2+P1_2,cnt,40,0.85
+all devices running,CH3,RBF,test_anomaly2,S1_2+S2_1,cnt,40,0.825
+all devices running,CH3,RBF,test_anomaly2,S1_2+S2_2,cnt,40,0.8
+all devices running,CH3,RBF,test_anomaly2,S2_1+C1_1,cnt,40,0.6
+all devices running,CH3,RBF,test_anomaly2,S2_1+P1_1,cnt,40,0.675
+all devices running,CH3,RBF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH3,RBF,test_anomaly2,S2_2+P1_2,cnt,40,0.225
+all devices running,CH3,RBF,test_normal,normal,cnt,24,0.167
+all devices running,CH3,ZZ,test_anomaly1,C1_1,cnt,40,0.0
+all devices running,CH3,ZZ,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH3,ZZ,test_anomaly1,P1_1,cnt,40,0.05
+all devices running,CH3,ZZ,test_anomaly1,P1_2,cnt,40,0.85
+all devices running,CH3,ZZ,test_anomaly1,S1_1,cnt,40,0.75
+all devices running,CH3,ZZ,test_anomaly1,S1_2,cnt,40,0.525
+all devices running,CH3,ZZ,test_anomaly1,S2_1,cnt,40,1.0
+all devices running,CH3,ZZ,test_anomaly1,S2_2,cnt,40,0.55
+all devices running,CH3,ZZ,test_anomaly2,P1_1+C1_1,cnt,40,0.425
+all devices running,CH3,ZZ,test_anomaly2,S1_1+C1_1,cnt,40,0.075
+all devices running,CH3,ZZ,test_anomaly2,S1_1+P1_1,cnt,40,0.125
+all devices running,CH3,ZZ,test_anomaly2,S1_1+S2_1,cnt,40,0.25
+all devices running,CH3,ZZ,test_anomaly2,S1_1+S2_2,cnt,40,0.925
+all devices running,CH3,ZZ,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH3,ZZ,test_anomaly2,S1_2+P1_2,cnt,40,0.85
+all devices running,CH3,ZZ,test_anomaly2,S1_2+S2_1,cnt,40,0.85
+all devices running,CH3,ZZ,test_anomaly2,S1_2+S2_2,cnt,40,0.8
+all devices running,CH3,ZZ,test_anomaly2,S2_1+C1_1,cnt,40,0.65
+all devices running,CH3,ZZ,test_anomaly2,S2_1+P1_1,cnt,40,0.675
+all devices running,CH3,ZZ,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH3,ZZ,test_anomaly2,S2_2+P1_2,cnt,40,0.45
+all devices running,CH3,ZZ,test_normal,normal,cnt,24,0.292
+all devices running,CH3,IF,test_anomaly1,C1_1,cnt,40,0.0
+all devices running,CH3,IF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH3,IF,test_anomaly1,P1_1,cnt,40,0.0
+all devices running,CH3,IF,test_anomaly1,P1_2,cnt,40,0.825
+all devices running,CH3,IF,test_anomaly1,S1_1,cnt,40,0.75
+all devices running,CH3,IF,test_anomaly1,S1_2,cnt,40,0.45
+all devices running,CH3,IF,test_anomaly1,S2_1,cnt,40,1.0
+all devices running,CH3,IF,test_anomaly1,S2_2,cnt,40,0.25
+all devices running,CH3,IF,test_anomaly2,P1_1+C1_1,cnt,40,0.275
+all devices running,CH3,IF,test_anomaly2,S1_1+C1_1,cnt,40,0.0
+all devices running,CH3,IF,test_anomaly2,S1_1+P1_1,cnt,40,0.025
+all devices running,CH3,IF,test_anomaly2,S1_1+S2_1,cnt,40,0.0
+all devices running,CH3,IF,test_anomaly2,S1_1+S2_2,cnt,40,0.8
+all devices running,CH3,IF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH3,IF,test_anomaly2,S1_2+P1_2,cnt,40,0.825
+all devices running,CH3,IF,test_anomaly2,S1_2+S2_1,cnt,40,0.75
+all devices running,CH3,IF,test_anomaly2,S1_2+S2_2,cnt,40,0.8
+all devices running,CH3,IF,test_anomaly2,S2_1+C1_1,cnt,40,0.2
+all devices running,CH3,IF,test_anomaly2,S2_1+P1_1,cnt,40,0.65
+all devices running,CH3,IF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH3,IF,test_anomaly2,S2_2+P1_2,cnt,40,0.15
+all devices running,CH3,IF,test_normal,normal,cnt,24,0.208
+all devices running,CH3,AE,test_anomaly1,C1_1,cnt,40,0.075
+all devices running,CH3,AE,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH3,AE,test_anomaly1,P1_1,cnt,40,0.075
+all devices running,CH3,AE,test_anomaly1,P1_2,cnt,40,0.95
+all devices running,CH3,AE,test_anomaly1,S1_1,cnt,40,0.95
+all devices running,CH3,AE,test_anomaly1,S1_2,cnt,40,0.65
+all devices running,CH3,AE,test_anomaly1,S2_1,cnt,40,1.0
+all devices running,CH3,AE,test_anomaly1,S2_2,cnt,40,0.9
+all devices running,CH3,AE,test_anomaly2,P1_1+C1_1,cnt,40,0.775
+all devices running,CH3,AE,test_anomaly2,S1_1+C1_1,cnt,40,0.325
+all devices running,CH3,AE,test_anomaly2,S1_1+P1_1,cnt,40,0.425
+all devices running,CH3,AE,test_anomaly2,S1_1+S2_1,cnt,40,0.25
+all devices running,CH3,AE,test_anomaly2,S1_1+S2_2,cnt,40,0.875
+all devices running,CH3,AE,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH3,AE,test_anomaly2,S1_2+P1_2,cnt,40,0.925
+all devices running,CH3,AE,test_anomaly2,S1_2+S2_1,cnt,40,0.85
+all devices running,CH3,AE,test_anomaly2,S1_2+S2_2,cnt,40,0.8
+all devices running,CH3,AE,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,CH3,AE,test_anomaly2,S2_1+P1_1,cnt,40,0.75
+all devices running,CH3,AE,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH3,AE,test_anomaly2,S2_2+P1_2,cnt,40,0.375
+all devices running,CH3,AE,test_normal,normal,cnt,24,0.25
+all devices running,CH3,RF,test_anomaly1,C1_1,cnt,40,0.0
+all devices running,CH3,RF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,CH3,RF,test_anomaly1,P1_1,cnt,40,0.05
+all devices running,CH3,RF,test_anomaly1,P1_2,cnt,40,0.75
+all devices running,CH3,RF,test_anomaly1,S1_1,cnt,40,0.65
+all devices running,CH3,RF,test_anomaly1,S1_2,cnt,40,0.45
+all devices running,CH3,RF,test_anomaly1,S2_1,cnt,40,0.95
+all devices running,CH3,RF,test_anomaly1,S2_2,cnt,40,0.625
+all devices running,CH3,RF,test_anomaly2,P1_1+C1_1,cnt,40,0.2
+all devices running,CH3,RF,test_anomaly2,S1_1+C1_1,cnt,40,0.025
+all devices running,CH3,RF,test_anomaly2,S1_1+P1_1,cnt,40,0.0
+all devices running,CH3,RF,test_anomaly2,S1_1+S2_1,cnt,40,0.3
+all devices running,CH3,RF,test_anomaly2,S1_1+S2_2,cnt,40,0.775
+all devices running,CH3,RF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,CH3,RF,test_anomaly2,S1_2+P1_2,cnt,40,0.65
+all devices running,CH3,RF,test_anomaly2,S1_2+S2_1,cnt,40,0.425
+all devices running,CH3,RF,test_anomaly2,S1_2+S2_2,cnt,40,0.8
+all devices running,CH3,RF,test_anomaly2,S2_1+C1_1,cnt,40,0.175
+all devices running,CH3,RF,test_anomaly2,S2_1+P1_1,cnt,40,0.525
+all devices running,CH3,RF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,CH3,RF,test_anomaly2,S2_2+P1_2,cnt,40,0.325
+all devices running,CH3,RF,test_normal,normal,cnt,24,0.125
+all devices running,ZCH1,RBF,test_anomaly1,C1_1,cnt,40,0.6
+all devices running,ZCH1,RBF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH1,RBF,test_anomaly1,P1_1,cnt,40,1.0
+all devices running,ZCH1,RBF,test_anomaly1,P1_2,cnt,40,0.6
+all devices running,ZCH1,RBF,test_anomaly1,S1_1,cnt,40,0.925
+all devices running,ZCH1,RBF,test_anomaly1,S1_2,cnt,40,0.5
+all devices running,ZCH1,RBF,test_anomaly1,S2_1,cnt,40,1.0
+all devices running,ZCH1,RBF,test_anomaly1,S2_2,cnt,40,0.5
+all devices running,ZCH1,RBF,test_anomaly2,P1_1+C1_1,cnt,40,0.7
+all devices running,ZCH1,RBF,test_anomaly2,S1_1+C1_1,cnt,40,0.025
+all devices running,ZCH1,RBF,test_anomaly2,S1_1+P1_1,cnt,40,0.875
+all devices running,ZCH1,RBF,test_anomaly2,S1_1+S2_1,cnt,40,0.15
+all devices running,ZCH1,RBF,test_anomaly2,S1_1+S2_2,cnt,40,0.925
+all devices running,ZCH1,RBF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,RBF,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH1,RBF,test_anomaly2,S1_2+S2_1,cnt,40,0.125
+all devices running,ZCH1,RBF,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH1,RBF,test_anomaly2,S2_1+C1_1,cnt,40,0.75
+all devices running,ZCH1,RBF,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH1,RBF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,RBF,test_anomaly2,S2_2+P1_2,cnt,40,0.525
+all devices running,ZCH1,RBF,test_normal,normal,cnt,24,0.208
+all devices running,ZCH1,ZZ,test_anomaly1,C1_1,cnt,40,0.65
+all devices running,ZCH1,ZZ,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH1,ZZ,test_anomaly1,P1_1,cnt,40,1.0
+all devices running,ZCH1,ZZ,test_anomaly1,P1_2,cnt,40,0.75
+all devices running,ZCH1,ZZ,test_anomaly1,S1_1,cnt,40,0.975
+all devices running,ZCH1,ZZ,test_anomaly1,S1_2,cnt,40,0.375
+all devices running,ZCH1,ZZ,test_anomaly1,S2_1,cnt,40,1.0
+all devices running,ZCH1,ZZ,test_anomaly1,S2_2,cnt,40,0.625
+all devices running,ZCH1,ZZ,test_anomaly2,P1_1+C1_1,cnt,40,0.85
+all devices running,ZCH1,ZZ,test_anomaly2,S1_1+C1_1,cnt,40,0.075
+all devices running,ZCH1,ZZ,test_anomaly2,S1_1+P1_1,cnt,40,0.525
+all devices running,ZCH1,ZZ,test_anomaly2,S1_1+S2_1,cnt,40,0.15
+all devices running,ZCH1,ZZ,test_anomaly2,S1_1+S2_2,cnt,40,1.0
+all devices running,ZCH1,ZZ,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,ZZ,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH1,ZZ,test_anomaly2,S1_2+S2_1,cnt,40,0.325
+all devices running,ZCH1,ZZ,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH1,ZZ,test_anomaly2,S2_1+C1_1,cnt,40,0.8
+all devices running,ZCH1,ZZ,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH1,ZZ,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,ZZ,test_anomaly2,S2_2+P1_2,cnt,40,0.65
+all devices running,ZCH1,ZZ,test_normal,normal,cnt,24,0.125
+all devices running,ZCH1,IF,test_anomaly1,C1_1,cnt,40,0.75
+all devices running,ZCH1,IF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH1,IF,test_anomaly1,P1_1,cnt,40,0.475
+all devices running,ZCH1,IF,test_anomaly1,P1_2,cnt,40,0.775
+all devices running,ZCH1,IF,test_anomaly1,S1_1,cnt,40,0.675
+all devices running,ZCH1,IF,test_anomaly1,S1_2,cnt,40,0.5
+all devices running,ZCH1,IF,test_anomaly1,S2_1,cnt,40,0.9
+all devices running,ZCH1,IF,test_anomaly1,S2_2,cnt,40,0.45
+all devices running,ZCH1,IF,test_anomaly2,P1_1+C1_1,cnt,40,0.8
+all devices running,ZCH1,IF,test_anomaly2,S1_1+C1_1,cnt,40,0.125
+all devices running,ZCH1,IF,test_anomaly2,S1_1+P1_1,cnt,40,0.55
+all devices running,ZCH1,IF,test_anomaly2,S1_1+S2_1,cnt,40,0.05
+all devices running,ZCH1,IF,test_anomaly2,S1_1+S2_2,cnt,40,0.775
+all devices running,ZCH1,IF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,IF,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH1,IF,test_anomaly2,S1_2+S2_1,cnt,40,0.425
+all devices running,ZCH1,IF,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH1,IF,test_anomaly2,S2_1+C1_1,cnt,40,0.2
+all devices running,ZCH1,IF,test_anomaly2,S2_1+P1_1,cnt,40,0.825
+all devices running,ZCH1,IF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,IF,test_anomaly2,S2_2+P1_2,cnt,40,0.6
+all devices running,ZCH1,IF,test_normal,normal,cnt,24,0.208
+all devices running,ZCH1,AE,test_anomaly1,C1_1,cnt,40,0.825
+all devices running,ZCH1,AE,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly1,P1_1,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly1,S1_1,cnt,40,0.975
+all devices running,ZCH1,AE,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly1,S2_1,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly1,S2_2,cnt,40,0.95
+all devices running,ZCH1,AE,test_anomaly2,P1_1+C1_1,cnt,40,0.85
+all devices running,ZCH1,AE,test_anomaly2,S1_1+C1_1,cnt,40,0.475
+all devices running,ZCH1,AE,test_anomaly2,S1_1+P1_1,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly2,S1_1+S2_1,cnt,40,0.65
+all devices running,ZCH1,AE,test_anomaly2,S1_1+S2_2,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly2,S1_2+S2_1,cnt,40,0.375
+all devices running,ZCH1,AE,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly2,S2_1+C1_1,cnt,40,0.825
+all devices running,ZCH1,AE,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,AE,test_anomaly2,S2_2+P1_2,cnt,40,0.925
+all devices running,ZCH1,AE,test_normal,normal,cnt,24,0.25
+all devices running,ZCH1,RF,test_anomaly1,C1_1,cnt,40,0.825
+all devices running,ZCH1,RF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH1,RF,test_anomaly1,P1_1,cnt,40,0.775
+all devices running,ZCH1,RF,test_anomaly1,P1_2,cnt,40,0.9
+all devices running,ZCH1,RF,test_anomaly1,S1_1,cnt,40,0.8
+all devices running,ZCH1,RF,test_anomaly1,S1_2,cnt,40,0.975
+all devices running,ZCH1,RF,test_anomaly1,S2_1,cnt,40,0.925
+all devices running,ZCH1,RF,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH1,RF,test_anomaly2,P1_1+C1_1,cnt,40,0.975
+all devices running,ZCH1,RF,test_anomaly2,S1_1+C1_1,cnt,40,0.6
+all devices running,ZCH1,RF,test_anomaly2,S1_1+P1_1,cnt,40,0.9
+all devices running,ZCH1,RF,test_anomaly2,S1_1+S2_1,cnt,40,0.25
+all devices running,ZCH1,RF,test_anomaly2,S1_1+S2_2,cnt,40,0.975
+all devices running,ZCH1,RF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,RF,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH1,RF,test_anomaly2,S1_2+S2_1,cnt,40,0.475
+all devices running,ZCH1,RF,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH1,RF,test_anomaly2,S2_1+C1_1,cnt,40,0.6
+all devices running,ZCH1,RF,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH1,RF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH1,RF,test_anomaly2,S2_2+P1_2,cnt,40,0.975
+all devices running,ZCH1,RF,test_normal,normal,cnt,24,0.0
+all devices running,ZCH2,RBF,test_anomaly1,C1_1,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly1,P1_1,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly1,S1_1,cnt,40,0.8
+all devices running,ZCH2,RBF,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly1,S2_1,cnt,40,0.95
+all devices running,ZCH2,RBF,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,P1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S1_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S1_1+S2_1,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S1_1+S2_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S1_2+S2_1,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_anomaly2,S2_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,RBF,test_normal,normal,cnt,24,0.125
+all devices running,ZCH2,ZZ,test_anomaly1,C1_1,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly1,P1_1,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly1,S1_1,cnt,40,0.775
+all devices running,ZCH2,ZZ,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly1,S2_1,cnt,40,0.9
+all devices running,ZCH2,ZZ,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,P1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S1_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S1_1+S2_1,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S1_1+S2_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S1_2+S2_1,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_anomaly2,S2_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,ZZ,test_normal,normal,cnt,24,0.125
+all devices running,ZCH2,IF,test_anomaly1,C1_1,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly1,P1_1,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly1,S1_1,cnt,40,0.775
+all devices running,ZCH2,IF,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly1,S2_1,cnt,40,0.95
+all devices running,ZCH2,IF,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,P1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S1_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S1_1+S2_1,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S1_1+S2_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S1_2+S2_1,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_anomaly2,S2_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,IF,test_normal,normal,cnt,24,0.083
+all devices running,ZCH2,AE,test_anomaly1,C1_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly1,P1_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly1,S1_1,cnt,40,0.8
+all devices running,ZCH2,AE,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly1,S2_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,P1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S1_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S1_1+S2_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S1_1+S2_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S1_2+S2_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_anomaly2,S2_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,AE,test_normal,normal,cnt,24,0.083
+all devices running,ZCH2,RF,test_anomaly1,C1_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly1,P1_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly1,S1_1,cnt,40,0.925
+all devices running,ZCH2,RF,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly1,S2_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,P1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S1_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S1_1+S2_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S1_1+S2_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S1_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S1_2+S2_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_anomaly2,S2_2+P1_2,cnt,40,1.0
+all devices running,ZCH2,RF,test_normal,normal,cnt,24,0.083
+all devices running,ZCH3,RBF,test_anomaly1,C1_1,cnt,40,0.0
+all devices running,ZCH3,RBF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH3,RBF,test_anomaly1,P1_1,cnt,40,0.0
+all devices running,ZCH3,RBF,test_anomaly1,P1_2,cnt,40,0.0
+all devices running,ZCH3,RBF,test_anomaly1,S1_1,cnt,40,0.75
+all devices running,ZCH3,RBF,test_anomaly1,S1_2,cnt,40,0.0
+all devices running,ZCH3,RBF,test_anomaly1,S2_1,cnt,40,0.25
+all devices running,ZCH3,RBF,test_anomaly1,S2_2,cnt,40,0.0
+all devices running,ZCH3,RBF,test_anomaly2,P1_1+C1_1,cnt,40,0.05
+all devices running,ZCH3,RBF,test_anomaly2,S1_1+C1_1,cnt,40,0.05
+all devices running,ZCH3,RBF,test_anomaly2,S1_1+P1_1,cnt,40,0.25
+all devices running,ZCH3,RBF,test_anomaly2,S1_1+S2_1,cnt,40,0.2
+all devices running,ZCH3,RBF,test_anomaly2,S1_1+S2_2,cnt,40,0.05
+all devices running,ZCH3,RBF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,RBF,test_anomaly2,S1_2+P1_2,cnt,40,0.0
+all devices running,ZCH3,RBF,test_anomaly2,S1_2+S2_1,cnt,40,0.025
+all devices running,ZCH3,RBF,test_anomaly2,S1_2+S2_2,cnt,40,0.0
+all devices running,ZCH3,RBF,test_anomaly2,S2_1+C1_1,cnt,40,0.375
+all devices running,ZCH3,RBF,test_anomaly2,S2_1+P1_1,cnt,40,0.025
+all devices running,ZCH3,RBF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,RBF,test_anomaly2,S2_2+P1_2,cnt,40,0.0
+all devices running,ZCH3,RBF,test_normal,normal,cnt,24,0.167
+all devices running,ZCH3,ZZ,test_anomaly1,C1_1,cnt,40,0.075
+all devices running,ZCH3,ZZ,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH3,ZZ,test_anomaly1,P1_1,cnt,40,0.0
+all devices running,ZCH3,ZZ,test_anomaly1,P1_2,cnt,40,0.0
+all devices running,ZCH3,ZZ,test_anomaly1,S1_1,cnt,40,0.775
+all devices running,ZCH3,ZZ,test_anomaly1,S1_2,cnt,40,0.025
+all devices running,ZCH3,ZZ,test_anomaly1,S2_1,cnt,40,0.4
+all devices running,ZCH3,ZZ,test_anomaly1,S2_2,cnt,40,0.05
+all devices running,ZCH3,ZZ,test_anomaly2,P1_1+C1_1,cnt,40,0.1
+all devices running,ZCH3,ZZ,test_anomaly2,S1_1+C1_1,cnt,40,0.2
+all devices running,ZCH3,ZZ,test_anomaly2,S1_1+P1_1,cnt,40,0.4
+all devices running,ZCH3,ZZ,test_anomaly2,S1_1+S2_1,cnt,40,0.6
+all devices running,ZCH3,ZZ,test_anomaly2,S1_1+S2_2,cnt,40,0.175
+all devices running,ZCH3,ZZ,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,ZZ,test_anomaly2,S1_2+P1_2,cnt,40,0.35
+all devices running,ZCH3,ZZ,test_anomaly2,S1_2+S2_1,cnt,40,0.15
+all devices running,ZCH3,ZZ,test_anomaly2,S1_2+S2_2,cnt,40,0.175
+all devices running,ZCH3,ZZ,test_anomaly2,S2_1+C1_1,cnt,40,0.0
+all devices running,ZCH3,ZZ,test_anomaly2,S2_1+P1_1,cnt,40,0.125
+all devices running,ZCH3,ZZ,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,ZZ,test_anomaly2,S2_2+P1_2,cnt,40,0.05
+all devices running,ZCH3,ZZ,test_normal,normal,cnt,24,0.125
+all devices running,ZCH3,IF,test_anomaly1,C1_1,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH3,IF,test_anomaly1,P1_1,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly1,P1_2,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly1,S1_1,cnt,40,0.5
+all devices running,ZCH3,IF,test_anomaly1,S1_2,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly1,S2_1,cnt,40,0.325
+all devices running,ZCH3,IF,test_anomaly1,S2_2,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly2,P1_1+C1_1,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly2,S1_1+C1_1,cnt,40,0.1
+all devices running,ZCH3,IF,test_anomaly2,S1_1+P1_1,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly2,S1_1+S2_1,cnt,40,0.375
+all devices running,ZCH3,IF,test_anomaly2,S1_1+S2_2,cnt,40,0.125
+all devices running,ZCH3,IF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,IF,test_anomaly2,S1_2+P1_2,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly2,S1_2+S2_1,cnt,40,0.1
+all devices running,ZCH3,IF,test_anomaly2,S1_2+S2_2,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly2,S2_1+C1_1,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly2,S2_1+P1_1,cnt,40,0.0
+all devices running,ZCH3,IF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,IF,test_anomaly2,S2_2+P1_2,cnt,40,0.0
+all devices running,ZCH3,IF,test_normal,normal,cnt,24,0.083
+all devices running,ZCH3,AE,test_anomaly1,C1_1,cnt,40,0.85
+all devices running,ZCH3,AE,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH3,AE,test_anomaly1,P1_1,cnt,40,0.425
+all devices running,ZCH3,AE,test_anomaly1,P1_2,cnt,40,0.3
+all devices running,ZCH3,AE,test_anomaly1,S1_1,cnt,40,0.775
+all devices running,ZCH3,AE,test_anomaly1,S1_2,cnt,40,0.2
+all devices running,ZCH3,AE,test_anomaly1,S2_1,cnt,40,0.4
+all devices running,ZCH3,AE,test_anomaly1,S2_2,cnt,40,0.025
+all devices running,ZCH3,AE,test_anomaly2,P1_1+C1_1,cnt,40,0.425
+all devices running,ZCH3,AE,test_anomaly2,S1_1+C1_1,cnt,40,0.4
+all devices running,ZCH3,AE,test_anomaly2,S1_1+P1_1,cnt,40,0.625
+all devices running,ZCH3,AE,test_anomaly2,S1_1+S2_1,cnt,40,0.425
+all devices running,ZCH3,AE,test_anomaly2,S1_1+S2_2,cnt,40,0.3
+all devices running,ZCH3,AE,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,AE,test_anomaly2,S1_2+P1_2,cnt,40,0.175
+all devices running,ZCH3,AE,test_anomaly2,S1_2+S2_1,cnt,40,0.225
+all devices running,ZCH3,AE,test_anomaly2,S1_2+S2_2,cnt,40,0.1
+all devices running,ZCH3,AE,test_anomaly2,S2_1+C1_1,cnt,40,0.7
+all devices running,ZCH3,AE,test_anomaly2,S2_1+P1_1,cnt,40,0.9
+all devices running,ZCH3,AE,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,AE,test_anomaly2,S2_2+P1_2,cnt,40,0.025
+all devices running,ZCH3,AE,test_normal,normal,cnt,24,0.125
+all devices running,ZCH3,RF,test_anomaly1,C1_1,cnt,40,0.975
+all devices running,ZCH3,RF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH3,RF,test_anomaly1,P1_1,cnt,40,0.85
+all devices running,ZCH3,RF,test_anomaly1,P1_2,cnt,40,0.75
+all devices running,ZCH3,RF,test_anomaly1,S1_1,cnt,40,0.9
+all devices running,ZCH3,RF,test_anomaly1,S1_2,cnt,40,0.95
+all devices running,ZCH3,RF,test_anomaly1,S2_1,cnt,40,0.925
+all devices running,ZCH3,RF,test_anomaly1,S2_2,cnt,40,0.65
+all devices running,ZCH3,RF,test_anomaly2,P1_1+C1_1,cnt,40,0.9
+all devices running,ZCH3,RF,test_anomaly2,S1_1+C1_1,cnt,40,0.975
+all devices running,ZCH3,RF,test_anomaly2,S1_1+P1_1,cnt,40,0.925
+all devices running,ZCH3,RF,test_anomaly2,S1_1+S2_1,cnt,40,0.95
+all devices running,ZCH3,RF,test_anomaly2,S1_1+S2_2,cnt,40,0.875
+all devices running,ZCH3,RF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,RF,test_anomaly2,S1_2+P1_2,cnt,40,0.825
+all devices running,ZCH3,RF,test_anomaly2,S1_2+S2_1,cnt,40,0.975
+all devices running,ZCH3,RF,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH3,RF,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH3,RF,test_anomaly2,S2_1+P1_1,cnt,40,1.0
+all devices running,ZCH3,RF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH3,RF,test_anomaly2,S2_2+P1_2,cnt,40,0.8
+all devices running,ZCH3,RF,test_normal,normal,cnt,24,0.042
+all devices running,ZCH4,RBF,test_anomaly1,C1_1,cnt,40,0.925
+all devices running,ZCH4,RBF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH4,RBF,test_anomaly1,P1_1,cnt,40,0.975
+all devices running,ZCH4,RBF,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH4,RBF,test_anomaly1,S1_1,cnt,40,0.15
+all devices running,ZCH4,RBF,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH4,RBF,test_anomaly1,S2_1,cnt,40,0.7
+all devices running,ZCH4,RBF,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH4,RBF,test_anomaly2,P1_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,RBF,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,RBF,test_anomaly2,S1_1+P1_1,cnt,40,0.95
+all devices running,ZCH4,RBF,test_anomaly2,S1_1+S2_1,cnt,40,0.9
+all devices running,ZCH4,RBF,test_anomaly2,S1_1+S2_2,cnt,40,0.725
+all devices running,ZCH4,RBF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,RBF,test_anomaly2,S1_2+P1_2,cnt,40,0.3
+all devices running,ZCH4,RBF,test_anomaly2,S1_2+S2_1,cnt,40,0.825
+all devices running,ZCH4,RBF,test_anomaly2,S1_2+S2_2,cnt,40,0.675
+all devices running,ZCH4,RBF,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,RBF,test_anomaly2,S2_1+P1_1,cnt,40,0.35
+all devices running,ZCH4,RBF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,RBF,test_anomaly2,S2_2+P1_2,cnt,40,0.95
+all devices running,ZCH4,RBF,test_normal,normal,cnt,24,0.0
+all devices running,ZCH4,ZZ,test_anomaly1,C1_1,cnt,40,0.85
+all devices running,ZCH4,ZZ,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH4,ZZ,test_anomaly1,P1_1,cnt,40,0.925
+all devices running,ZCH4,ZZ,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH4,ZZ,test_anomaly1,S1_1,cnt,40,0.0
+all devices running,ZCH4,ZZ,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH4,ZZ,test_anomaly1,S2_1,cnt,40,0.55
+all devices running,ZCH4,ZZ,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH4,ZZ,test_anomaly2,P1_1+C1_1,cnt,40,0.95
+all devices running,ZCH4,ZZ,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,ZZ,test_anomaly2,S1_1+P1_1,cnt,40,0.325
+all devices running,ZCH4,ZZ,test_anomaly2,S1_1+S2_1,cnt,40,0.85
+all devices running,ZCH4,ZZ,test_anomaly2,S1_1+S2_2,cnt,40,0.475
+all devices running,ZCH4,ZZ,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,ZZ,test_anomaly2,S1_2+P1_2,cnt,40,0.325
+all devices running,ZCH4,ZZ,test_anomaly2,S1_2+S2_1,cnt,40,0.625
+all devices running,ZCH4,ZZ,test_anomaly2,S1_2+S2_2,cnt,40,0.6
+all devices running,ZCH4,ZZ,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,ZZ,test_anomaly2,S2_1+P1_1,cnt,40,0.325
+all devices running,ZCH4,ZZ,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,ZZ,test_anomaly2,S2_2+P1_2,cnt,40,0.825
+all devices running,ZCH4,ZZ,test_normal,normal,cnt,24,0.0
+all devices running,ZCH4,IF,test_anomaly1,C1_1,cnt,40,0.775
+all devices running,ZCH4,IF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH4,IF,test_anomaly1,P1_1,cnt,40,0.85
+all devices running,ZCH4,IF,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH4,IF,test_anomaly1,S1_1,cnt,40,0.575
+all devices running,ZCH4,IF,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH4,IF,test_anomaly1,S2_1,cnt,40,0.8
+all devices running,ZCH4,IF,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH4,IF,test_anomaly2,P1_1+C1_1,cnt,40,0.975
+all devices running,ZCH4,IF,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,IF,test_anomaly2,S1_1+P1_1,cnt,40,0.375
+all devices running,ZCH4,IF,test_anomaly2,S1_1+S2_1,cnt,40,0.975
+all devices running,ZCH4,IF,test_anomaly2,S1_1+S2_2,cnt,40,0.725
+all devices running,ZCH4,IF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,IF,test_anomaly2,S1_2+P1_2,cnt,40,0.425
+all devices running,ZCH4,IF,test_anomaly2,S1_2+S2_1,cnt,40,0.925
+all devices running,ZCH4,IF,test_anomaly2,S1_2+S2_2,cnt,40,0.825
+all devices running,ZCH4,IF,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,IF,test_anomaly2,S2_1+P1_1,cnt,40,0.525
+all devices running,ZCH4,IF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,IF,test_anomaly2,S2_2+P1_2,cnt,40,0.975
+all devices running,ZCH4,IF,test_normal,normal,cnt,24,0.0
+all devices running,ZCH4,AE,test_anomaly1,C1_1,cnt,40,0.975
+all devices running,ZCH4,AE,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly1,P1_1,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly1,S1_1,cnt,40,0.45
+all devices running,ZCH4,AE,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly1,S2_1,cnt,40,0.7
+all devices running,ZCH4,AE,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly2,P1_1+C1_1,cnt,40,0.975
+all devices running,ZCH4,AE,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly2,S1_1+P1_1,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly2,S1_1+S2_1,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly2,S1_1+S2_2,cnt,40,0.9
+all devices running,ZCH4,AE,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly2,S1_2+P1_2,cnt,40,0.25
+all devices running,ZCH4,AE,test_anomaly2,S1_2+S2_1,cnt,40,0.95
+all devices running,ZCH4,AE,test_anomaly2,S1_2+S2_2,cnt,40,0.625
+all devices running,ZCH4,AE,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly2,S2_1+P1_1,cnt,40,0.45
+all devices running,ZCH4,AE,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,AE,test_anomaly2,S2_2+P1_2,cnt,40,1.0
+all devices running,ZCH4,AE,test_normal,normal,cnt,24,0.083
+all devices running,ZCH4,RF,test_anomaly1,C1_1,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly1,C1_2,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly1,P1_1,cnt,40,0.9
+all devices running,ZCH4,RF,test_anomaly1,P1_2,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly1,S1_1,cnt,40,0.9
+all devices running,ZCH4,RF,test_anomaly1,S1_2,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly1,S2_1,cnt,40,0.975
+all devices running,ZCH4,RF,test_anomaly1,S2_2,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,P1_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,S1_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,S1_1+P1_1,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,S1_1+S2_1,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,S1_1+S2_2,cnt,40,0.775
+all devices running,ZCH4,RF,test_anomaly2,S1_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,S1_2+P1_2,cnt,40,0.925
+all devices running,ZCH4,RF,test_anomaly2,S1_2+S2_1,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,S1_2+S2_2,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,S2_1+C1_1,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,S2_1+P1_1,cnt,40,0.975
+all devices running,ZCH4,RF,test_anomaly2,S2_2+C1_2,cnt,40,1.0
+all devices running,ZCH4,RF,test_anomaly2,S2_2+P1_2,cnt,40,1.0
+all devices running,ZCH4,RF,test_normal,normal,cnt,24,0.0
