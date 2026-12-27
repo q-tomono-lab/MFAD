@@ -1,10 +1,10 @@
-"""All-devices-running (cross-day) evaluation for one channel: AR(8) features, OC-SVM with the RBF kernel and the
+"""All-devices-running (cross-day) evaluation for one channel: AR(8), MFCC or MFCC-PCA features, OC-SVM with the RBF kernel and the
 ZZ-feature-map fidelity kernel, isolation forest and autoencoder (reference values), random forest (supervised,
 3-fold cross-validation grouped by recording). Same features, model selection and metrics as mfad_baselines.py.
 
 Input: a folder made by prepare_inputs.py with splits_allrunning_crossday.csv.
 Usage:
-    python scripts/mfad_allrunning.py work/ar/CH1      # writes results.csv and scores.npz in that folder
+    python scripts/mfad_allrunning.py work/ar/CH1 [--features mfcc | --features mfcc_pca --k 8]   # writes results.csv and scores.npz in that folder
 """
 import csv, os, sys
 import numpy as np
@@ -58,17 +58,23 @@ def main(folder):
     rows = list(csv.DictReader(open(os.path.join(folder, 'dataset.csv'), encoding='utf-8')))
     F, fid, pos = [], [], []
     for i, r in enumerate(rows):
-        f, p = M.file_frames(os.path.join(folder, r['file'])); F.append(f); pos.append(p); fid += [i] * len(f)
+        f, p = M.frames(os.path.join(folder, r['file'])); F.append(f); pos.append(p); fid += [i] * len(f)
     F, pos, fid = np.vstack(F), np.concatenate(pos), np.array(fid)
     roles = np.array([r['role'] for r in rows]); labels = np.array([r['label'] for r in rows])
     tr = roles[fid] == 'train'; te = ~tr
     mu, sd = F[tr].mean(0), F[tr].std(0) + 1e-12; Z = (F - mu) / sd
-    out, SC, y, val = evaluate(Z[tr], Z[te], fid[te], pos[te], labels[fid[te]], roles[fid[te]])
-    np.savez(os.path.join(folder, 'scores.npz'), y=y, val=val, fid=fid[te], pos=pos[te], label=labels[fid[te]], group=roles[fid[te]], **SC)
-    with open(os.path.join(folder, 'results.csv'), 'w', newline='') as f:
+    Ztr, Zte = M.reduce(Z[tr], Z[te])
+    out, SC, y, val = evaluate(Ztr, Zte, fid[te], pos[te], labels[fid[te]], roles[fid[te]])
+    sfx = M.suffix()
+    np.savez(os.path.join(folder, f'scores{sfx}.npz'), y=y, val=val, fid=fid[te], pos=pos[te], label=labels[fid[te]], group=roles[fid[te]], **SC)
+    with open(os.path.join(folder, f'results{sfx}.csv'), 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
     for o in out: print(o)
 
 
 if __name__ == '__main__':
+    if '--features' in sys.argv:
+        M.FEATURES = sys.argv[sys.argv.index('--features') + 1]
+    if '--k' in sys.argv:
+        M.NPC = int(sys.argv[sys.argv.index('--k') + 1])
     main(sys.argv[1])
