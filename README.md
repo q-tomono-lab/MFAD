@@ -13,6 +13,11 @@ microphones and a 360-degree microphone, for unsupervised anomaly detection and 
 1. **AR features.** In each 0.5-s frame of the 11.025-kHz signal, an 8th-order autoregressive model is fitted by the
    Yule–Walker equations; its 8 coefficients, standardized with the training frames, are the features
    (as in T. Tomono and K. Tsujimura, arXiv:2510.05594).
+   **MFCC features** (option `mfcc`): on the same frames, Hann window, power spectrum, 40 mel bands (HTK scale,
+   20–5500 Hz), log, orthonormal DCT-II; coefficients 1–8 (coefficient 0, the overall level, is left out).
+   **MFCC-PCA features** (option `mfcc_pca`, with `k`): MFCC coefficients 1–20, standardized, then a PCA fitted on the
+   normal training frames; the first `k` component scores (order of explained variance, not whitened) are the
+   features, so the quantum kernel uses `k` qubits.
 2. **Regions.** The first 30 % of the frames of each test take form the validation region (hyperparameter selection,
    thresholds); results are reported on the remaining 70 %.
 3. **Main comparison**, trained on normal frames only: one-class SVM (ν = 0.05) with the RBF kernel and with the
@@ -24,9 +29,6 @@ microphones and a 360-degree microphone, for unsupervised anomaly detection and 
    validation windows.
 
 ## Benchmark 1: neighbor-day benchmark with drift control
-
-Recording modes: `cnt` (continuous) takes are consecutive 180-s segments of a recording of continuous operation;
-`ind` (individual) takes are consecutive 20-s segments of a separate recording.
 
 `splits/splits_neighbor_day_benchmark.csv` (also in the dataset). Normal and anomalous recordings were made at most
 one day apart:
@@ -47,21 +49,37 @@ later-day normal windows above the detection threshold (`false_alarm_later_days`
 git clone https://github.com/q-tomono-lab/MFAD.git
 cd MFAD
 pip install -r requirements.txt          # Python 3.10 or later
-bash scripts/run_benchmark.sh /path/to/MFAD_v1 CH2
+bash scripts/run_benchmark.sh /path/to/MFAD_v1 CH2          # AR features
+bash scripts/run_benchmark.sh /path/to/MFAD_v1 CH2 mfcc     # MFCC features
+bash scripts/run_benchmark.sh /path/to/MFAD_v1 CH2 mfcc_pca 8   # MFCC 1-20 -> PCA -> 8 components = 8 qubits
 ```
 
 `/path/to/MFAD_v1` is the folder where the MFAD ZIP files from Zenodo were extracted. Channels are `CH1`–`CH3`
 (shotgun microphones) and `ZCH1`–`ZCH4` (Zoom H3-VR, Ambisonics W, Y, Z, X). The script builds `work/nd/<channel>/`
 with the takes resampled to 11.025 kHz (first 60 s of each 180-s take, whole 20-s takes), then writes `results.csv`
-and the per-frame scores `scores.npz`. One channel takes about 5–10 minutes on two CPU cores.
+and the per-frame scores `scores.npz` (suffix `_mfcc` or `_mfcc_pca<k>` for the other feature sets). One channel takes about 5–10 minutes on two CPU cores.
 
 ## Reference 2: all devices running, one and two anomalies (cross-day)
 
-`bash scripts/run_allrunning.sh /path/to/MFAD_v1 CH1` uses `splits/splits_allrunning_crossday.csv`: training on
+`bash scripts/run_allrunning.sh /path/to/MFAD_v1 CH1 [mfcc | mfcc_pca k]` uses `splits/splits_allrunning_crossday.csv`: training on
 normal recordings with all devices running (2026-01-15, `cnt` takes 1–7), testing on takes 8–10, on single anomalies
 with the other devices running (case 3, 8 labels) and on two simultaneous anomalies (case 4, 13 pairs), `cnt` takes.
 All anomalous recordings of these cases were made on other days than the normal recordings, so the results include
 day-to-day drift; treat them as cross-day reference values.
+
+### AR versus MFCC
+
+With MFCC features the frame AUCs are higher on most channels (OC-SVM RBF 0.79–0.94 against 0.74–0.89 with AR on the
+neighbor-day benchmark), but the normal S2 takes recorded 37 days later are flagged in 70–100 % of 5-s windows on all
+seven channels (AR: 0–5 % on ZCH1–ZCH3). Higher AUCs with a feature set should therefore always be read together
+with the drift-control columns.
+
+### MFCC-PCA: principal components as qubits
+
+With MFCC 1–20 reduced by PCA to k components (k = 4–12), the RBF kernel reaches frame AUCs of 0.77–0.91 at k = 8 on
+the neighbor-day benchmark; with all devices running the AUC rises with k. The ZZ kernel is below the RBF kernel for
+every k (significantly lower on five or six of seven channels on the neighbor-day benchmark, never significantly
+higher there). The ZZ states are computed exactly with fast Walsh–Hadamard transforms, so k = 12 runs on a laptop.
 
 ## Rebuilding the full aligned recordings
 
@@ -85,6 +103,8 @@ selected recordings (`condition_id` in `metadata.csv`).
 | `results/allrunning_results.csv` | Reference 2, all methods and channels, one and two anomalies |
 | `results/bootstrap_zz_vs_rbf.csv` | Take-level bootstrap of the frame-AUC difference ZZ − RBF (99 % intervals, p values), both evaluations |
 | `results/detection_rate_per_label.csv` | Fraction of 5-s windows above the threshold, per method, label and recording mode |
+| `results/*_mfcc.csv` | The same four tables with MFCC features instead of AR features |
+| `results/*mfcc_pca*.csv` | MFCC-PCA features, OC-SVM RBF and ZZ for k = 4, 6, 8, 10, 12 (and k = 8 whitened): results, bootstrap ZZ − RBF, later-day false alarms by device, detection rate per label |
 | `results/finite_shots.csv` | Frame AUC of the ZZ kernel with kernel entries estimated from 100 or 1000 shots |
 | `results/drift_tone_levels.csv` | Level differences of each device's tones between recordings (Fig. 3 of the paper) |
 
@@ -98,7 +118,7 @@ Please cite the dataset DOI and the data descriptor paper (citation to be added)
 
 ## Authors
 
-Takao Tomono (Japan Aerospace Exploration Agency; Prefectural University of Kumamoto from April 2027),
-Kazuya Tsujimura (TOPPAN Holdings Inc.) and Hidenori Tanaka (TOPPAN Holdings Inc.). Contact: takao.tomono@ieee.org
+Takao Tomono (Japan Aerospace Exploration Agency; Prefectural University of Kumamoto from April 2027) and
+Kazuya Tsujimura (TOPPAN Holdings Inc.). Contact: takao.tomono@ieee.org
 
 This research was conducted with support from NEDO (Project No. JPNP23003).
