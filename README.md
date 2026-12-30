@@ -4,7 +4,7 @@ Code for the data descriptor of **MFAD**, a set of machine-sound recordings of a
 (conveyor C1, vacuum evaporator P1, spray units S1 and S2) in a soundproof room, recorded with three shotgun
 microphones and a 360-degree microphone, for unsupervised anomaly detection and identification of the anomalous device.
 
-- **Dataset (audio, metadata, splits)**: Zenodo, DOI [10.5281/zenodo.25278869](https://doi.org/10.5281/zenodo.25278869), CC BY 4.0
+- **Dataset (audio, metadata, splits)**: Zenodo, DOI [10.5281/zenodo.25626424](https://doi.org/10.5281/zenodo.25626424), CC BY 4.0
 - **Code (this repository)**: https://github.com/q-tomono-lab/MFAD — AR features and the reference results. The
   audio is not stored here.
 
@@ -118,7 +118,9 @@ Please cite the dataset DOI and the data descriptor paper (citation to be added)
 
 ## Authors
 
-Takao Tomono (Japan Aerospace Exploration Agency; Prefectural University of Kumamoto from April 2027) and
-Kazuya Tsujimura (TOPPAN Holdings Inc.). Contact: takao.tomono@ieee.org
+Takao Tomono (Keio University at the time of recording; now Japan Aerospace Exploration Agency and Prefectural
+University of Kumamoto from April 2027), Kazuya Tsujimura (TOPPAN Holdings Inc.) and Hidenori Tanaka (TOPPAN Holdings
+Inc.). Contact: takao.tomono@ieee.org
 
-This research was conducted with support from NEDO (Project No. JPNP23003).
+This research was conducted with support from NEDO (Project No. JPNP23003). The recordings were made at the TOPPAN Technical Research Institute
+(TOPPAN Holdings Inc.) while T. Tomono was with Keio University.
