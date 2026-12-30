@@ -12,7 +12,8 @@ microphones and a 360-degree microphone, for unsupervised anomaly detection and 
 
 1. **AR features.** In each 0.5-s frame of the 11.025-kHz signal, an 8th-order autoregressive model is fitted by the
    Yule–Walker equations; its 8 coefficients, standardized with the training frames, are the features
-   (as in T. Tomono and K. Tsujimura, arXiv:2510.05594).
+   (as in T. Tomono and K. Tsujimura, IEEE QCE 2025, pp. 1776–1784,
+   doi:10.1109/QCE65121.2025.00195).
    **MFCC features** (option `mfcc`): on the same frames, Hann window, power spectrum, 40 mel bands (HTK scale,
    20–5500 Hz), log, orthonormal DCT-II; coefficients 1–8 (coefficient 0, the overall level, is left out).
    **MFCC-PCA features** (option `mfcc_pca`, with `k`): MFCC coefficients 1–20, standardized, then a PCA fitted on the
